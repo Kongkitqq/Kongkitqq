@@ -1,6 +1,6 @@
 # Kongkit Yeesai (Ikkiw)
 
-Backend & Full-Stack Developer based in Thailand.  
+Backend Developer at **Internet Thailand Public Company Limited (INET)**, focused on CRM systems and backend services.  
 B.Sc. in Information and Communication Technology, Prince of Songkla University (First-Class Honors, GPAX 3.62).
 
 [Portfolio](https://kongkitqq.github.io/portkongkit/) · [Email](mailto:kongkit.ys@gmail.com)
@@ -8,6 +8,11 @@ B.Sc. in Information and Communication Technology, Prince of Songkla University 
 ---
 
 ### Experience
+
+**Backend Developer** — Internet Thailand Public Company Limited (INET)  
+*Present*  
+- Building and maintaining backend services and APIs for CRM systems.
+- Designing data models, integrating internal services, and supporting production deployments.
 
 **Software Trainee (Co-op)** — Internet Thailand Public Company Limited (INET)  
 *Nov 2025 – Mar 2026*  
