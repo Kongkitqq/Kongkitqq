@@ -1,51 +1,41 @@
-# Hi there, I'm Kongkit  👋
+# Kongkit Yeesai (Ikkiw)
 
-<div align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2F80ED&center=true&vCenter=true&width=600&lines=Building+Digital+Solutions;Full-Stack+%26+Backend+Developer;ICT+Graduate+%40+PSU" alt="Typing SVG" />
-</div>
+Backend & Full-Stack Developer based in Thailand.  
+B.Sc. in Information and Communication Technology, Prince of Songkla University (First-Class Honors, GPAX 3.62).
 
-<br/>
-
-## 🚀 About Me
-
-I am a results-driven developer with a strong foundation in modern web applications. I enjoy building solid backend architectures and translating business needs into efficient software. 
-
-- 🎓 Currently finishing my ICT degree at **Prince of Songkla University**.
-- 💼 Recently completed a Backend Developer Co-op at **Internet Thailand (INET)**.
-- 🌱 I’m currently diving deeper into **Node.js, FastAPI, and Cloud Deployment**.
-- 💬 Ask me about **JavaScript, Python, and API Development**.
-- 📫 Reach me at: **kongkit.ys@gmail.com**
+[Portfolio](https://kongkitqq.github.io/portkongkit/) · [Email](mailto:kongkit.ys@gmail.com)
 
 ---
 
-## 💻 Tech Stack
+### Experience
 
-<div align="left">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</div>
+**Software Trainee (Co-op)** — Internet Thailand Public Company Limited (INET)  
+*Nov 2025 – Mar 2026*  
+- Built Node.js backend APIs and MongoDB schemas for *Challenge Period*, an internal HR evaluation system that replaced paper-based workflows with real-time status tracking.
+- Worked across Node.js, Go (Fiber), Vue.js, Docker, and Git; delivered production-ready modules integrated with existing HR services.
 
-<br/>
+**Web & Mobile Developer Intern** — Education and Innovative Learning Academy (EILA), PSU  
+*Apr 2025 – Jun 2025*  
+- Developed a full-stack booth reservation system using Node.js, JavaScript, Tailwind CSS, and PostgreSQL.
+- Authored SRS documentation and handled deployments on Railway and Render.
 
-## 🔥 Featured Projects
+---
 
-| Project Name | Description | Tech Stack |
+### Selected Projects
+
+| Project | Summary | Stack |
 | :--- | :--- | :--- |
-| **Challenge Period** | Transformed manual workflows into a production-ready tracking system. | `Node.js`, `MongoDB` |
-| **Plant Disease AI** | Deep Learning model for leaf classification with 98% accuracy. | `Python`, `FastAPI` |
-| **PSU Parking Web** | Full-stack parking management prototype. | `React`, `Node.js` |
+| **Challenge Period** | Internal evaluation platform built during INET co-op to digitize HR review workflows. | `Node.js` `MongoDB` `Vue.js` `Go` `Docker` |
+| **Image Segmentation Web App** | Full-stack app for object segmentation & side-by-side model comparison (DeepLabV3, FCN, LRASPP, Mask R-CNN). | `React` `FastAPI` `PyTorch` `ONNX Runtime` |
+| **Tomato Leaf Disease Classifier** | CNN-based leaf disease classification web app (Senior Project). | `Python` `FastAPI` `React` `PyTorch` |
+| **[PSU Parking](https://github.com/Kongkitqq/Psu-parking)** | Campus parking locator with Google Maps API integration and search/filter features. | `Node.js` `Express` `JavaScript` |
 
 ---
 
-## 📈 My GitHub Stats
+### Tech Stack
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME_HERE&show_icons=true&theme=tokyonight&hide_border=true&title_color=2F80ED" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME_HERE&layout=compact&theme=tokyonight&hide_border=true&title_color=2F80ED" height="165" alt="Top Languages" />
-</div>
+- **Backend:** Node.js, Go (Fiber), Python (FastAPI, Flask), REST APIs
+- **Frontend:** TypeScript, JavaScript, React, Vue.js, Tailwind CSS
+- **Database:** PostgreSQL, MongoDB
+- **AI / ML:** PyTorch, ONNX Runtime, Computer Vision (CNN, Segmentation)
+- **Tools & Testing:** Git, Docker, Postman, Playwright
