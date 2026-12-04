@@ -33,7 +33,7 @@ B.Sc. in Information and Communication Technology, Prince of Songkla University 
 | **Challenge Period** | Internal evaluation platform built during INET co-op to digitize HR review workflows. | `Node.js` `MongoDB` `Vue.js` `Go` `Docker` |
 | **Image Segmentation Web App** | Full-stack app for object segmentation & side-by-side model comparison (DeepLabV3, FCN, LRASPP, Mask R-CNN). | `React` `FastAPI` `PyTorch` `ONNX Runtime` |
 | **Tomato Leaf Disease Classifier** | CNN-based leaf disease classification web app (Senior Project). | `Python` `FastAPI` `React` `PyTorch` |
-| **[PSU Parking](https://github.com/Kongkitqq/Psu-parking)** | Campus parking locator with Google Maps API integration and search/filter features. | `Node.js` `Express` `JavaScript` |
+| **PSU Parking** | Campus parking locator with Google Maps API integration and search/filter features. | `Node.js` `Express` `JavaScript` |
 
 ---
 
